@@ -1,0 +1,19 @@
+{
+	"providers": [
+		{
+			"type": "reference",
+			"id": "minecraft:include/space"
+		},
+		{
+			"type": "ttf",
+			"file": "code5:pixellari.ttf",
+			"shift": [0.0, 0.0],
+			"size": 16.0,
+			"oversample": 1.0
+		},
+		{
+			"type": "reference",
+			"id": "minecraft:include/default"
+		}
+	]
+}

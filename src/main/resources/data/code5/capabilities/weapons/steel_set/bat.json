@@ -1,0 +1,9 @@
+{
+	"type": "epicfight:longsword",
+	"attributes": {
+		"common": {
+			"impact": 2.6,
+			"max_strikes": 2
+		}
+	}
+}

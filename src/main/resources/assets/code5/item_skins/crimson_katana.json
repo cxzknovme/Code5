@@ -1,0 +1,11 @@
+{
+	"trail": {
+		"color": [255, 255, 255],
+		"begin_pos": [0.0, 0.0, -0.2],
+		"end_pos": [0.0, 0.5, -2.05],
+		"lifetime": 8,
+		"interpolations": 5,
+		"texture_path": "code5:textures/vfx/trail/crimson_trail.png",
+		"particle_type": "epicfight:swing_trail"
+	}
+}

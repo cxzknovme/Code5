@@ -1,0 +1,15 @@
+{
+  "item.code5.steel_set.sword": "Steel Sword",
+  "item.code5.steel_set.katana": "Steel Katana",
+  "item.code5.steel_set.knife": "Steel Knife",
+  "item.code5.steel_set.axe": "Steel Axe",
+  "item.code5.steel_set.hammer": "Steel Hammer",
+  "item.code5.steel_set.bat": "Steel Bat",
+  "item.code5.steel_set.key": "Steel Key",
+  "item.code5.crimson_katana": "Crimson Katana",
+
+  "key.categories.code5": "Code5",
+  "key.code5.world_map": "World Map",
+  "screen.code5.world_map": "World Map",
+  "screen.code5.waypoint.name_hint": "Waypoint name"
+}

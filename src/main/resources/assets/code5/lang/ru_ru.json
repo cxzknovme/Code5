@@ -1,0 +1,15 @@
+{
+  "item.code5.steel_set.sword": "Стальной меч",
+  "item.code5.steel_set.katana": "Стальная катана",
+  "item.code5.steel_set.knife": "Стальной нож",
+  "item.code5.steel_set.axe": "Стальной топор",
+  "item.code5.steel_set.hammer": "Стальной молот",
+  "item.code5.steel_set.bat": "Стальная бита",
+  "item.code5.steel_set.key": "Стальной ключ",
+  "item.code5.crimson_katana": "Багровая катана",
+
+  "key.categories.code5": "Code5",
+  "key.code5.world_map": "Карта мира",
+  "screen.code5.world_map": "Карта мира",
+  "screen.code5.waypoint.name_hint": "Название метки"
+}

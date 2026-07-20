@@ -1,0 +1,11 @@
+{
+	"trail": {
+		"color": [190, 225, 255],
+		"begin_pos": [0.0, 0.0, -0.2],
+		"end_pos": [0.0, 0.45, -1.9],
+		"lifetime": 7,
+		"interpolations": 5,
+		"texture_path": "epicfight:textures/particle/katana_trail.png",
+		"particle_type": "epicfight:swing_trail"
+	}
+}

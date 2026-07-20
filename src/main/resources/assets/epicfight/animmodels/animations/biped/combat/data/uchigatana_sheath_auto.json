@@ -1,0 +1,15 @@
+{
+	"trail_effects": [
+		{
+			"begin_pos": [0.1, -0.2, -0.2],
+			"end_pos": [0.1, -1.4, -2.0],
+			"start_time": 0.03,
+			"end_time": 0.40,
+			"fade_time": 0.45,
+			"interpolations": 10,
+			"lifetime": 8,
+			"joint": "Tool_R",
+			"item_skin_hand": "main_hand"
+		}
+	]
+}

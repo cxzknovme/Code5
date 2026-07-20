@@ -1,0 +1,30 @@
+# Gradle
+.gradle/
+build/
+
+# IDE
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+eclipse/
+.eclipse/
+.metadata/
+.settings/
+.classpath
+.project
+bin/
+
+# Игровая папка dev-клиента: миры, логи, кэш карты, настройки
+run/
+runs/
+
+# ОС
+Thumbs.db
+.DS_Store
+
+# Логи и крэши
+logs/
+crash-reports/
+*.log

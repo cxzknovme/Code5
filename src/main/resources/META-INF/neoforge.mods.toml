@@ -1,0 +1,34 @@
+modLoader = "javafml"
+loaderVersion = "${loader_version_range}"
+license = "${mod_license}"
+
+[[mods]]
+modId = "${mod_id}"
+version = "${mod_version}"
+displayName = "${mod_name}"
+authors = "${mod_authors}"
+description = '''${mod_description}'''
+
+[[dependencies.${mod_id}]]
+modId = "neoforge"
+type = "required"
+versionRange = "${neo_version_range}"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.${mod_id}]]
+modId = "minecraft"
+type = "required"
+versionRange = "${minecraft_version_range}"
+ordering = "NONE"
+side = "BOTH"
+
+# Epic Fight даёт боёвку и анимации. Зависимость необязательная: без него мод
+# работает (предметы, статы, инвентарь), просто оружие бьёт по-ванильному —
+# датапак совместимости в data/code5/capabilities/weapons просто не читается.
+[[dependencies.${mod_id}]]
+modId = "epicfight"
+type = "optional"
+versionRange = "[21.0,)"
+ordering = "AFTER"
+side = "BOTH"
